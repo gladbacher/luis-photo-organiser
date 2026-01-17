@@ -1,0 +1,66 @@
+<body>
+
+  <h1>Luis' Photo Organiser</h1>
+  <p>Safe, simple photo organisation</p>
+
+  <!-- Welcome Screen -->
+  <div id="welcome">
+    <button id="startBtn">Start New Job</button>
+  </div>
+
+  <!-- Job Setup Screen -->
+  <div id="setup" class="hidden">
+    <h2>Job Setup</h2>
+
+    <label>
+      Client name:
+      <input type="text" id="clientName">
+    </label>
+    <br><br>
+
+    <label>
+      Device:
+      <select id="device">
+        <option>Phone</option>
+        <option>Tablet</option>
+        <option>Computer</option>
+      </select>
+    </label>
+    <br><br>
+
+    <label>
+      Time limit:
+      <select id="timeLimit">
+        <option value="30">30 minutes</option>
+        <option value="45">45 minutes</option>
+        <option value="60">60 minutes</option>
+      </select>
+    </label>
+    <br><br>
+
+    <button id="beginJobBtn">Begin Organising</button>
+  </div>
+
+  <!-- Checklist Screen -->
+  <div id="app" class="hidden">
+
+    <h2>Photo Organising Checklist</h2>
+
+    <p id="jobInfo"></p>
+
+    <ul>
+      <li><input type="checkbox"> Ask what photos are important</li>
+      <li><input type="checkbox"> Check photos are backed up</li>
+      <li><input type="checkbox"> Create folders</li>
+      <li><input type="checkbox"> Sort photos</li>
+      <li><input type="checkbox"> Review together</li>
+      <li><input type="checkbox"> Finish job</li>
+    </ul>
+
+    <div id="timer">Time: 0 minutes</div>
+
+    <button id="finishBtn">Finish Job</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
